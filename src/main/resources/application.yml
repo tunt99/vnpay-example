@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: pay-example
+  datasource:
+    url: jdbc:mysql://localhost:3306/vnp_example
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  ssl:
+    key-store: classpath:${KEY_STORE_NAME}
+    key-store-password: ${KEY_STORE_PASSWORD}
+    key-store-type: PKCS12
+    key-alias: ${KEY_ALIAS}
+
+vnpay:
+  properties:
+    hash-secret: ${VN_PAY_HASH_SECRET}
+    tmn-code: ${VN_TMN_CODE}
+    return-url: https://localhost:8080/api/pay/return-url
+    payment-url: https://sandbox.vnpayment.vn/paymentv2/vpcpay.html
+

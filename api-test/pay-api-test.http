@@ -1,0 +1,4 @@
+### Test get payment QR
+GET https://localhost:8080/api/pay/get-payment-qr/c5f4a2d0-0c1b-4bfe-9c89-7b4e2a3df98b
+Accept: application/json
+
